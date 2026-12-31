@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie &amp; Souvenirs — REBT (Bargny → Thiès)</title>
+  <meta name="description" content="Galerie photos et souvenirs des événements du Rassemblement des Étudiants de Bargny à Thiès (REBT).">
+  <meta name="theme-color" content="#0c2340">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_SN">
+  <meta property="og:site_name" content="REBT — Bargny → Thiès">
+  <meta property="og:title" content="Galerie & Souvenirs — REBT (Bargny → Thiès)">
+  <meta property="og:description" content="Photos et vidéos des moments forts du Rassemblement des Étudiants de Bargny à Thiès (REBT).">
+  <meta property="og:image" content="https://keita174.github.io/Thies/images/apercu-partage.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Galerie & Souvenirs — REBT">
+  <meta name="twitter:description" content="Photos et vidéos des moments forts du REBT (Bargny → Thiès).">
+  <meta name="twitter:image" content="https://keita174.github.io/Thies/images/apercu-partage.jpg">
+  <link rel="icon" href="images/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="images/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="galerie">
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Retour à l’accueil REBT">
+        <span class="brand-mark" id="brandMarkGallery" aria-hidden="true">REBT</span>
+        <span class="brand-text"><strong>REBT</strong><small>Bargny → Thiès</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggleGallery" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="navGallery" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#parcours">Parcours d’accueil</a>
+        <a href="index.html#logement">Logement &amp; carte</a>
+        <a href="index.html#bureau">Le Bureau</a>
+        <a href="index.html#activites">Activités</a>
+        <a href="galerie.html" class="nav-active" aria-current="page">Galerie &amp; Souvenirs</a>
+        <a href="index.html#ressources">Ressources</a>
+        <button class="nav-ai" type="button" data-ai-open>✦ Assistant IA</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-gallery" aria-labelledby="galHeroTitle">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-gallery-inner">
+        <p class="eyebrow">Rassemblement des Étudiants de Bargny à Thiès</p>
+        <h1 id="galHeroTitle">Galerie <span>&amp; Souvenirs</span></h1>
+        <p class="lead">Les moments forts du REBT en images, réunis dans un espace à part — à consulter ou à télécharger librement, sans passer par WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#photos">Voir les photos</a>
+          <a class="btn btn-outline-light" href="#videos">Voir les vidéos</a>
+          <a class="btn btn-outline" id="galerieZipHero" href="#" download>Télécharger la galerie (.zip)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="souvenirs" aria-labelledby="souvenirsTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">À la une</p>
+          <h2 id="souvenirsTitle">Souvenirs marquants</h2>
+          <p>Un aperçu de l’événement. Clique sur une photo pour l’agrandir.</p>
+        </div>
+        <div class="souvenirs-grid" id="souvenirsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="photos" aria-labelledby="galerieTitle">
+      <div class="container">
+        <div class="section-head galerie-head">
+          <div>
+            <p class="eyebrow">Toute la galerie</p>
+            <h2 id="galerieTitle">Photos de l’événement REBT</h2>
+            <p id="galerieDesc"></p>
+          </div>
+          <div class="galerie-actions">
+            <a class="btn btn-small btn-outline" id="galerieZip" href="#" download>Télécharger toutes les photos (.zip)</a>
+          </div>
+        </div>
+        <div class="filters" id="galerieFilters" role="group" aria-label="Filtrer les photos"></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="videos" aria-labelledby="videosTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Vidéos</p>
+          <h2 id="videosTitle">Les pas de danse en vidéo</h2>
+          <p>Les moments en mouvement de l’événement. Appuie sur lecture pour regarder (les vidéos ne se chargent qu’à la demande).</p>
+        </div>
+        <div class="video-grid" id="videoGrid"></div>
+      </div>
+    </section>
+
+    <section class="section share-band" aria-label="Partager la galerie">
+      <div class="container share-inner">
+        <div>
+          <p class="eyebrow">Partager</p>
+          <h2>Un lien direct pour les photos</h2>
+          <p>Cette page a sa propre adresse : tu peux l’envoyer telle quelle aux étudiants, sans passer par le WhatsApp du bureau.</p>
+        </div>
+        <div class="share-actions">
+          <button class="btn btn-primary" type="button" id="copyLink">Copier le lien de cette page</button>
+          <a class="btn btn-outline" href="https://wa.me/221781343308?text=Bonjour%20Ousmane%2C%20je%20souhaite%20demander%20un%20accompagnement%20%C3%A0%20mon%20arriv%C3%A9e%20%C3%A0%20Thi%C3%A8s." target="_blank" rel="noopener">Demander un accompagnement</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>REBT — Galerie &amp; Souvenirs</strong>
+        <p>Rassemblement des Étudiants de Bargny à Thiès · souvenirs des événements de l’association.</p>
+      </div>
+      <div class="footer-contact" id="footerContactGallery"></div>
+      <div class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#parcours">Parcours</a>
+        <a href="index.html#bureau">Bureau</a>
+        <a href="index.html#activites">Activités</a>
+      </div>
+      <p class="footer-copy">© <span id="galYear"></span> REBT · Bargny → Thiès</p>
+    </div>
+  </footer>
+
+  <script src="contenu.js"></script>
+  <script src="navigation.js"></script>
+  <script src="galerie.js"></script>
+  <script src="assistant.js"></script>
+  <script>
+    (function () {
+      var y = document.getElementById("galYear");
+      if (y) y.textContent = new Date().getFullYear();
+      var z = document.getElementById("galerieZip");
+      var zh = document.getElementById("galerieZipHero");
+      if (z && zh) zh.setAttribute("href", z.getAttribute("href"));
+      var btn = document.getElementById("copyLink");
+      if (btn) btn.addEventListener("click", function () {
+        var url = window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () { btn.textContent = "Lien copié ✓"; });
+        } else {
+          window.prompt("Copie ce lien :", url);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

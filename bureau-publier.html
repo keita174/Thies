@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espace Bureau — Publications | REBT</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0c2340">
+  <meta property="og:title" content="Espace Bureau — REBT">
+  <meta property="og:description" content="Espace de publication du bureau du REBT.">
+  <meta property="og:image" content="https://keita174.github.io/Thies/images/apercu-partage.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="images/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Accueil REBT">
+        <span class="brand-mark" id="brandMark" aria-hidden="true">REBT</span>
+        <span class="brand-text"><strong>REBT</strong><small>Bargny → Thiès</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" aria-label="Navigation">
+        <a href="index.html">← Retour au site</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="galerie.html">Galerie</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="espace-main">
+    <!-- ===================== CONNEXION ===================== -->
+    <section class="espace-login" id="loginView">
+      <div class="espace-card">
+        <div class="espace-lock" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="15" r="1.5" fill="currentColor"/></svg>
+        </div>
+        <p class="eyebrow">Accès réservé au bureau</p>
+        <h1>Espace Bureau · Publications</h1>
+        <p class="espace-sub">Réservé au Président, au Secrétaire général et au Président de la commission social. Choisis ton rôle et entre ton mot de passe pour publier.</p>
+
+        <form id="loginForm" class="espace-form">
+          <label for="compteSelect">Ton rôle</label>
+          <select id="compteSelect"></select>
+
+          <label for="pwdInput">Mot de passe</label>
+          <div class="pwd-wrap">
+            <input id="pwdInput" type="password" autocomplete="current-password" placeholder="Entre ton mot de passe" required>
+            <button class="pwd-toggle" id="pwdToggle" type="button" aria-label="Afficher le mot de passe">👁</button>
+          </div>
+
+          <p class="espace-error" id="loginError" role="alert"></p>
+          <button class="btn btn-primary espace-submit" type="submit">Accéder à l’espace</button>
+        </form>
+        <p class="espace-foot"><a href="index.html">← Retour à l’accueil du REBT</a></p>
+        <p class="espace-version">Espace Bureau · mise à jour 30/12/2026 · mot de passe commun actif</p>
+      </div>
+    </section>
+
+    <!-- ===================== TABLEAU DE BORD ===================== -->
+    <section class="espace-dash" id="dashView" hidden>
+      <div class="container">
+        <div class="dash-top">
+          <div>
+            <p class="eyebrow">Espace Bureau · Connecté</p>
+            <h1 id="dashHello">Bonjour</h1>
+            <p id="dashRole"></p>
+          </div>
+          <div class="dash-actions">
+            <a class="btn btn-outline-light" href="index.html#publications">Voir les publications ↗</a>
+            <button class="btn btn-outline-light" id="logoutBtn" type="button">Déconnexion</button>
+          </div>
+        </div>
+
+        <div class="dash-notice" id="dashNotice">
+          <strong>Mode démo locale :</strong> tes publications sont enregistrées dans ce navigateur. Pour qu’elles soient visibles par tout le monde sur le site en ligne, clique sur <strong>« Exporter pour mise en ligne »</strong> et envoie le fichier à l’administrateur du site (ou colle-le dans <code>contenu.js</code>).
+        </div>
+
+        <div class="dash-grid">
+          <!-- Formulaire -->
+          <div class="dash-card">
+            <h2 id="formTitle">Nouvelle publication</h2>
+            <form id="pubForm" class="espace-form">
+              <input type="hidden" id="editId" value="">
+              <label for="fTitre">Titre *</label>
+              <input id="fTitre" type="text" maxlength="140" required placeholder="Ex. : Accueil des bacheliers 2026–2027">
+
+              <div class="form-row">
+                <div>
+                  <label for="fCat">Catégorie</label>
+                  <select id="fCat">
+                    <option value="Annonce">Annonce</option>
+                    <option value="Accueil">Accueil</option>
+                    <option value="Activité">Activité</option>
+                    <option value="Ressource">Ressource</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="fDate">Date (facultatif)</label>
+                  <input id="fDate" type="text" placeholder="Ex. : 15 septembre 2026">
+                </div>
+              </div>
+
+              <label for="fExtrait">Résumé court (visible sur la carte) *</label>
+              <textarea id="fExtrait" rows="2" maxlength="260" required placeholder="Une ou deux phrases qui donnent envie de lire…"></textarea>
+
+              <label for="fTexte">Texte complet *</label>
+              <textarea id="fTexte" rows="6" required placeholder="Écris ton annonce ici. Laisse une ligne vide entre deux paragraphes."></textarea>
+
+              <div class="form-row">
+                <div>
+                  <label for="fImage">Photo (facultatif)</label>
+                  <input id="fImage" type="file" accept="image/*">
+                  <small id="imgInfo">JPG/PNG, réduit automatiquement.</small>
+                </div>
+                <div>
+                  <label for="fImageUrl">… ou lien d’image</label>
+                  <input id="fImageUrl" type="text" placeholder="images/ma_photo.jpg">
+                </div>
+              </div>
+              <div class="img-preview" id="imgPreview" hidden><img id="imgPreviewEl" alt="Aperçu"><button type="button" id="imgClear">Retirer</button></div>
+
+              <div class="form-row">
+                <div>
+                  <label for="fLien">Lien du bouton (facultatif)</label>
+                  <input id="fLien" type="text" placeholder="#parcours ou galerie.html">
+                </div>
+                <div>
+                  <label for="fLienTexte">Texte du bouton</label>
+                  <input id="fLienTexte" type="text" placeholder="En savoir plus">
+                </div>
+              </div>
+
+              <div class="form-buttons">
+                <button class="btn btn-primary" type="submit" id="saveBtn">Publier</button>
+                <button class="btn btn-outline" type="button" id="cancelBtn" hidden>Annuler</button>
+              </div>
+              <p class="form-msg" id="formMsg" role="status"></p>
+            </form>
+          </div>
+
+          <!-- Liste -->
+          <div class="dash-card">
+            <div class="dash-list-head">
+              <h2>Publications (<span id="pubCount">0</span>)</h2>
+              <div class="dash-list-actions">
+                <button class="btn btn-small btn-primary" id="exportBtn" type="button">Exporter pour mise en ligne</button>
+                <button class="btn btn-small btn-outline" id="resetBtn" type="button">Réinitialiser</button>
+              </div>
+            </div>
+            <p class="dash-hint">Publié par <strong id="authorLabel"></strong> · enregistré sur cet appareil.</p>
+            <div class="dash-list" id="pubList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="contenu.js"></script>
+  <script src="navigation.js"></script>
+  <script src="bureau-publier.js"></script>
+  <script src="assistant.js"></script>
+  <script>
+    (function () {
+      var b = document.getElementById("menuToggle"), n = document.getElementById("nav");
+      if (!b || !n) return;
+      b.addEventListener("click", function () {
+        var open = n.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(open));
+      });
+      n.addEventListener("click", function (ev) {
+        if (ev.target.tagName === "A") { n.classList.remove("open"); b.setAttribute("aria-expanded", "false"); }
+      });
+    })();
+  </script>
+</body>
+</html>

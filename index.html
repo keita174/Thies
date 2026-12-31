@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REBT — Rassemblement des Étudiants de Bargny à Thiès</title>
+  <meta name="description" content="REBT : accueil des étudiants bacheliers de Bargny à Thiès, accompagnement pour la première visite d'appartement, bureau et activités annuelles.">
+  <meta name="theme-color" content="#0c2340">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_SN">
+  <meta property="og:site_name" content="REBT — Bargny → Thiès">
+  <meta property="og:title" content="REBT — De Bargny à Thiès, personne n’arrive seul">
+  <meta property="og:description" content="Accueil des nouveaux bacheliers de Bargny à Thiès : accompagnement à l’arrivée, logement, bureau, activités, galerie et avis anonymes.">
+  <meta property="og:image" content="https://keita174.github.io/Thies/images/apercu-partage.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="REBT — De Bargny à Thiès, personne n’arrive seul">
+  <meta name="twitter:description" content="Accueil des nouveaux bacheliers de Bargny à Thiès : accompagnement, logement, bureau, activités et galerie.">
+  <meta name="twitter:image" content="https://keita174.github.io/Thies/images/apercu-partage.jpg">
+  <link rel="icon" href="images/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="images/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Accueil REBT">
+        <span class="brand-mark" id="brandMark" aria-hidden="true">REBT</span>
+        <span class="brand-text"><strong>REBT</strong><small>Bargny → Thiès</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" aria-label="Navigation principale">
+        <a href="#parcours">Parcours d’accueil</a>
+        <a href="#logement">Logement &amp; carte</a>
+        <a href="#bureau">Le Bureau</a>
+        <a href="#publications">Publications</a>
+        <a href="#avis">Avis anonymes</a>
+        <a href="#activites">Activités</a>
+        <a class="nav-galerie" href="galerie.html">Galerie &amp; Souvenirs</a>
+        <a href="#ressources">Ressources</a>
+        <button class="nav-ai" type="button" data-ai-open>✦ Assistant IA</button>
+        <a class="nav-cta" data-whatsapp="Je contacte le bureau">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO / ACCUEIL ===================== -->
+    <section class="hero hero-lebou" aria-labelledby="heroTitle">
+      <div class="hero-photo" aria-hidden="true">
+        <img class="hero-slide is-active" src="images/hero/IMG-20250422-WA0155.jpg" alt="" loading="eager">
+        <img class="hero-slide" alt="" loading="lazy">
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
+      <svg class="hero-route" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="routeGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#f6b93b" stop-opacity="0"/>
+            <stop offset="35%" stop-color="#f6b93b" stop-opacity=".75"/>
+            <stop offset="75%" stop-color="#5fd3c0" stop-opacity=".8"/>
+            <stop offset="100%" stop-color="#5fd3c0" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="routeGlow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <path class="route-path" d="M-40,320 C220,300 340,120 620,180 C880,235 1020,90 1480,140" fill="none" stroke="url(#routeGrad)" stroke-width="1.4" stroke-dasharray="6 10"/>
+        <path class="route-pulse" d="M-40,320 C220,300 340,120 620,180 C880,235 1020,90 1480,140" fill="none" stroke="url(#routeGrad)" stroke-width="2.2" filter="url(#routeGlow)"/>
+        <circle class="route-dot" r="4" fill="#ffe28a" filter="url(#routeGlow)">
+          <animateMotion dur="7s" repeatCount="indefinite" path="M-40,320 C220,300 340,120 620,180 C880,235 1020,90 1480,140"/>
+        </circle>
+      </svg>
+      <div class="hero-motif" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,64 C120,120 240,120 360,96 C480,72 600,8 720,24 C840,40 960,104 1080,112 C1200,120 1320,72 1440,48 L1440,120 L0,120 Z" fill="rgba(246,185,59,0.18)"/>
+          <path d="M0,88 C160,56 280,24 420,40 C560,56 640,120 800,112 C960,104 1040,32 1180,24 C1280,18 1380,48 1440,72 L1440,120 L0,120 Z" fill="rgba(255,255,255,0.08)"/>
+        </svg>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow-lebou"><span class="eyebrow-line"></span>Fierté léboue · Solidarité · Réussite<span class="eyebrow-line"></span></p>
+          <p class="eyebrow" id="heroEyebrow">Bargny → Thiès · Promotion 2026–2027</p>
+          <h1 id="heroTitle"><span class="ht-line">De Bargny à Thiès,</span> <span class="ht-line ht-accent">personne n’arrive seul.</span></h1>
+          <p class="lead" id="heroLead"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#parcours">Je suis nouveau : parcours d'accueil</a>
+            <a class="btn btn-outline-light" id="heroWa" href="#" target="_blank" rel="noopener">Écrire au bureau sur WhatsApp</a>
+          </div>
+          <div class="hero-trust" id="heroTrust"></div>
+        </div>
+      </div>
+      <div class="hero-slideshow-ui" id="heroSlideshowUI" aria-label="Diaporama des photos du REBT">
+        <button class="hs-btn" id="hsPrev" type="button" aria-label="Photo précédente">‹</button>
+        <div class="hs-info">
+          <div class="hs-top"><span class="hs-label">Moments du REBT</span><span class="hs-count" id="hsCount"></span></div>
+          <div class="hs-bar"><i id="hsBar"></i></div>
+        </div>
+        <button class="hs-btn" id="hsNext" type="button" aria-label="Photo suivante">›</button>
+        <button class="hs-btn hs-pause" id="hsPause" type="button" aria-label="Mettre le diaporama en pause" aria-pressed="false">❚❚</button>
+      </div>
+      <a class="hero-scroll" href="#culture" aria-label="Découvrir la culture lébou">
+        <span>Découvrir</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m0 0 5-5m-5 5-5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+    </section>
+
+    <!-- ===================== ACCÈS RAPIDE ===================== -->
+    <section class="quick-access" aria-label="Accès rapide">
+      <div class="container">
+        <div class="quick-grid">
+          <a class="quick-card" href="#parcours">
+            <span class="quick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h10M4 12h7M4 17h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m15 11 2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="quick-label">Parcours d’accueil</span>
+            <span class="quick-sub">Arrivée & étapes</span>
+          </a>
+          <a class="quick-card" href="#logement">
+            <span class="quick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 10.5 12 3l9 7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M5.5 9.8V21h13V9.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <span class="quick-label">Logement</span>
+            <span class="quick-sub">Carte & repères</span>
+          </a>
+          <a class="quick-card" href="#" data-wa-chooser-toggle>
+            <span class="quick-icon quick-icon-gold" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10Z" stroke="currentColor" stroke-width="1.7"/></svg></span>
+            <span class="quick-label">Être accompagné</span>
+            <span class="quick-sub">Demande WhatsApp</span>
+          </a>
+          <a class="quick-card" href="#bureau">
+            <span class="quick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M16 11a3 3 0 1 0-2.2-5M8 11a3 3 0 1 1 2.2-5" stroke="currentColor" stroke-width="1.7"/><path d="M3 20c0-2.8 2.2-5 5-5s5 2.2 5 5M13 20c0-2.2 1.8-4 4-4s4 1.8 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <span class="quick-label">Le Bureau</span>
+            <span class="quick-sub">Contacts directs</span>
+          </a>
+          <a class="quick-card" href="#publications">
+            <span class="quick-icon quick-icon-gold" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h10l4 4v12H5V4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 4v4h4M8 12h8M8 16h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <span class="quick-label">Publications</span>
+            <span class="quick-sub">Annonces & actualités</span>
+          </a>
+          <a class="quick-card" href="galerie.html">
+            <span class="quick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h4l2-2h4l2 2h4v12H4V7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13" r="3" stroke="currentColor" stroke-width="1.7"/></svg></span>
+            <span class="quick-label">Galerie &amp; Souvenirs</span>
+            <span class="quick-sub">Photos & événements</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VOYAGE INTERACTIF ===================== -->
+    <section class="voyage" id="voyage" aria-labelledby="voyageTitle">
+      <div class="container">
+        <div class="voyage-head">
+          <div>
+            <p class="eyebrow">Parcours interactif · Bargny → Thiès</p>
+            <h2 id="voyageTitle">Ton arrivée à Thiès, <span>étape par étape</span></h2>
+            <p>Clique sur une étape ou lance le parcours : vois exactement ce qui t’attend, du départ de Bargny à ton installation.</p>
+          </div>
+          <button class="btn btn-outline-light voyage-play" id="voyagePlay" type="button" aria-pressed="false">▶ Lancer le parcours</button>
+        </div>
+
+        <div class="voyage-rail" id="voyageRail" role="tablist" aria-label="Étapes du parcours d’accueil">
+          <div class="voyage-track" aria-hidden="true"><div class="voyage-fill" id="voyageFill"></div></div>
+          <div class="voyage-runner" id="voyageRunner" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 15c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M4 11 12 4l8 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="voyage-nodes" id="voyageNodes"></div>
+        </div>
+
+        <div class="voyage-panel" id="voyagePanel" aria-live="polite"></div>
+
+        <div class="voyage-nav">
+          <button class="voyage-arrow" id="voyagePrev" type="button" aria-label="Étape précédente">← Précédent</button>
+          <span class="voyage-counter" id="voyageCounter">1 / 5</span>
+          <button class="voyage-arrow" id="voyageNext" type="button" aria-label="Étape suivante">Suivant →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHIFFRES ===================== -->
+    <section class="stats" aria-label="Le REBT en chiffres">
+      <div class="container stats-grid" id="statsGrid"></div>
+    </section>
+
+    <!-- ===================== CULTURE LÉBOU ===================== -->
+    <section class="section culture-lebou" id="culture" aria-labelledby="cultureTitle">
+      <div class="culture-pattern" aria-hidden="true"></div>
+      <div class="container">
+        <div class="culture-intro">
+          <div class="culture-intro-copy">
+            <p class="eyebrow">Nos racines · Notre force</p>
+            <h2 id="cultureTitle">La culture léboue, <span>l’âme du REBT</span></h2>
+            <p class="culture-lead">Bargny est une communauté léboue, tournée vers l’océan et portée par des valeurs fortes : le respect, le travail, la parole donnée et surtout l’entraide. C’est cet esprit qui guide le REBT à Thiès — accueillir chaque nouveau bachelier comme un frère, une sœur, et ne laisser personne seul.</p>
+            <div class="culture-signature">
+              <span class="sig-pill">🌊 Bargny, terre léboue</span>
+              <span class="sig-pill">🤝 Solidarité &amp; entraide</span>
+              <span class="sig-pill">🎓 Ambition &amp; réussite</span>
+            </div>
+          </div>
+          <figure class="culture-figure">
+            <div class="culture-figure-frame">
+              <img src="images/evenement/IMG-20250422-WA0177.jpg" alt="Étudiants du REBT réunis lors d’un événement" loading="lazy">
+            </div>
+            <figcaption>La communauté REBT, fière de ses racines léboues.</figcaption>
+          </figure>
+        </div>
+
+        <div class="culture-values">
+          <article class="culture-card">
+            <div class="culture-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 15c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 19c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 10l5-6 5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>La mer &amp; le courage</h3>
+            <p>À Bargny, l’océan forge le caractère : patience, courage et travail. La même énergie accompagne nos étudiants face aux défis de la vie universitaire à Thiès.</p>
+          </article>
+          <article class="culture-card">
+            <div class="culture-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M16 11a3 3 0 1 0-2.2-5M8 11a3 3 0 1 1 2.2-5" stroke="currentColor" stroke-width="1.6"/><path d="M3 20c0-2.8 2.2-5 5-5s5 2.2 5 5M13 20c0-2.2 1.8-4 4-4s4 1.8 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Solidarité léboue</h3>
+            <p>L’entraide est au cœur de notre identité. Au REBT, un ancien accueille un nouveau, l’oriente, l’accompagne — parce que la réussite se construit ensemble.</p>
+          </article>
+          <article class="culture-card">
+            <div class="culture-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M7 7c1.5-1.5 3.5-2 5-2s3.5.5 5 2M7 17c1.5 1.5 3.5 2 5 2s3.5-.5 5-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Culture &amp; transmission</h3>
+            <p>Respect des aînés, parole, tradition et fierté : nous transmettons aux plus jeunes les valeurs qui font la force de la communauté léboue de Bargny.</p>
+          </article>
+          <article class="culture-card">
+            <div class="culture-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 9l9-5 9 5-9 5-9-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11.5V15c0 1.7 2.2 3 5 3s5-1.3 5-3v-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Ambition &amp; réussite</h3>
+            <p>Étudier à Thiès, c’est porter haut le nom de Bargny. Chaque diplôme est une fierté pour la famille, pour le REBT et pour toute la communauté.</p>
+          </article>
+        </div>
+
+        <div class="culture-quote">
+          <div class="culture-quote-mark" aria-hidden="true">“</div>
+          <blockquote>
+            <p>De la plage de Bargny aux amphithéâtres de Thiès, nous avançons avec nos racines léboues : la solidarité comme boussole, la réussite comme horizon.</p>
+          </blockquote>
+          <p class="culture-quote-by">— L’esprit du Rassemblement des Étudiants de Bargny à Thiès</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PUBLICATIONS ===================== -->
+    <section class="section section-alt" id="publications" aria-labelledby="pubTitle">
+      <div class="container">
+        <div class="section-head pub-head">
+          <div>
+            <p class="eyebrow">Le journal du REBT</p>
+            <h2 id="pubTitle">Publications &amp; annonces</h2>
+            <p>Les informations du bureau, les conseils aux nouveaux étudiants et les actualités de la communauté de Bargny à Thiès.</p>
+          </div>
+          <a class="btn btn-primary pub-propose" href="bureau-publier.html">Espace Bureau 🔒 · Publier</a>
+        </div>
+        <div class="filters" id="pubFilters" role="group" aria-label="Filtrer les publications"></div>
+        <div class="pub-grid" id="pubGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== AVIS ANONYMES ===================== -->
+    <section class="section avis-section" id="avis" aria-labelledby="avisTitle">
+      <div class="container avis-layout">
+        <div class="avis-intro">
+          <p class="eyebrow">Ta voix compte · 100 % anonyme</p>
+          <h2 id="avisTitle">Boîte à avis anonymes</h2>
+          <p>Un avis sur le <strong>REBT</strong>, sur l’<strong>accueil</strong> ou sur un <strong>appartement</strong> ? Partage-le librement : aucun nom, aucun numéro, aucune inscription.</p>
+          <ul class="avis-promises">
+            <li><span>✓</span> Anonyme : on ne te demande rien qui t’identifie</li>
+            <li><span>✓</span> Libre : avis positif, conseil ou plainte constructive</li>
+            <li><span>✓</span> Utile : lu par le bureau pour améliorer l’accueil et le logement</li>
+          </ul>
+          <div class="avis-lock-note" id="avisModeNote"></div>
+          <div class="avis-mini-stats" id="avisMiniStats"></div>
+        </div>
+
+        <div class="avis-card">
+          <form id="avisForm" class="avis-form">
+            <p class="avis-form-label">1. Ton avis porte sur…</p>
+            <div class="avis-cats" id="avisCats" role="radiogroup" aria-label="Sujet de l’avis">
+              <button class="avis-cat active" type="button" data-cat="Le REBT" role="radio" aria-checked="true">🤝 Le REBT</button>
+              <button class="avis-cat" type="button" data-cat="Logement / appartement" role="radio" aria-checked="false">🏠 Logement / appartement</button>
+              <button class="avis-cat" type="button" data-cat="Accueil à Thiès" role="radio" aria-checked="false">🚉 Accueil à Thiès</button>
+              <button class="avis-cat" type="button" data-cat="Activités" role="radio" aria-checked="false">🎉 Activités</button>
+              <button class="avis-cat" type="button" data-cat="Autre" role="radio" aria-checked="false">💬 Autre</button>
+            </div>
+
+            <p class="avis-form-label">2. Tu recommandes ? <span class="avis-optional">(facultatif)</span></p>
+            <div class="avis-stars" id="avisStars" role="radiogroup" aria-label="Note de 1 à 5">
+              <button type="button" data-note="1" aria-label="1 étoile">★</button>
+              <button type="button" data-note="2" aria-label="2 étoiles">★</button>
+              <button type="button" data-note="3" aria-label="3 étoiles">★</button>
+              <button type="button" data-note="4" aria-label="4 étoiles">★</button>
+              <button type="button" data-note="5" aria-label="5 étoiles">★</button>
+            </div>
+
+            <label class="avis-form-label" for="avisTexte">3. Écris ton avis *</label>
+            <textarea id="avisTexte" rows="5" maxlength="1200" required placeholder="Raconte ton expérience, donne un conseil, signale un problème… N’écris ni ton nom ni ton numéro."></textarea>
+            <div class="avis-count"><span id="avisCharCount">0</span> / 1200</div>
+
+            <p class="avis-anon-badge">🔒 Avis anonyme — aucune donnée personnelle demandée</p>
+            <div class="avis-actions">
+              <button class="btn btn-primary" type="submit" id="avisSubmit">Envoyer mon avis anonyme</button>
+              <button class="btn btn-outline" type="button" id="avisWhatsapp">Envoyer via WhatsApp</button>
+            </div>
+            <p class="avis-wa-note">WhatsApp affiche ton numéro au bureau : utilise-le seulement si tu acceptes d’être identifié.</p>
+            <p class="avis-msg" id="avisMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+
+      <div class="container avis-local" id="avisLocalBox" hidden>
+        <div class="avis-local-head">
+          <h3>Avis enregistrés sur cet appareil (<span id="avisLocalCount">0</span>)</h3>
+          <div>
+            <button class="btn btn-small btn-outline" id="avisExport" type="button">Exporter les avis (.txt)</button>
+            <button class="btn btn-small btn-danger" id="avisClear" type="button">Effacer</button>
+          </div>
+        </div>
+        <div class="avis-local-list" id="avisLocalList"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PARCOURS D'ACCUEIL ===================== -->
+    <section class="section" id="parcours" aria-labelledby="parcoursTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Étape par étape</p>
+          <h2 id="parcoursTitle">Ton parcours d’accueil, du départ de Bargny à ton installation</h2>
+          <p>Chaque année, le bureau du REBT accueille les bacheliers de Bargny à Thiès et les accompagne pour leur premier contact et leur première visite d’appartement.</p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+
+        <div class="callout callout-gold">
+          <div>
+            <strong>Le « premier CAD » : on t’accompagne deux fois.</strong>
+            <p>À ton arrivée à Thiès (point de rendez-vous et orientation) <em>et</em> lors de la première visite de l’appartement avec un membre du bureau, pour vérifier le logement, le quartier et le bail avec toi.</p>
+          </div>
+          <button class="btn btn-primary" type="button" data-wa-chooser-toggle>Réserver mon accompagnement</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOGEMENT & CARTE ===================== -->
+    <section class="section section-alt" id="logement" aria-labelledby="logementTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Se repérer &amp; se loger</p>
+          <h2 id="logementTitle">Points de rendez-vous, quartiers et cartes</h2>
+          <p>Les repères qui évitent de tourner en rond le premier jour. Clique sur « Ouvrir la carte » pour l’itinéraire depuis ton téléphone.</p>
+        </div>
+
+        <div class="map-layout">
+          <div class="map-frame">
+            <iframe id="mapFrame" title="Carte de Thiès — repères du REBT" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map-caption" id="mapCaption"></div>
+          </div>
+          <div class="map-side">
+            <h3>Points de rendez-vous</h3>
+            <div class="card-list" id="rendezVous"></div>
+            <h3>Quartiers &amp; cités où logent les étudiants</h3>
+            <div class="card-list" id="quartiers"></div>
+          </div>
+        </div>
+
+        <div class="sub-block">
+          <div class="sub-head">
+            <h3>Visiter un appartement : la checklist du REBT</h3>
+            <button class="btn btn-small btn-outline" id="printChecklist" type="button">Imprimer la checklist</button>
+          </div>
+          <div class="checklist-grid" id="checklist"></div>
+        </div>
+
+        <div class="sub-block">
+          <h3>Créneaux d’accueil &amp; visites accompagnées</h3>
+          <p class="muted">Les créneaux sont mis à jour avant chaque rentrée. Si aucun ne te convient, écris-nous sur WhatsApp.</p>
+          <div class="slots" id="creneaux"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FORMULAIRE D'ACCOMPAGNEMENT ===================== -->
+    <section class="section" id="demande" aria-labelledby="demandeTitle">
+      <div class="container demande-layout">
+        <div class="demande-copy">
+          <p class="eyebrow">On vient te chercher</p>
+          <h2 id="demandeTitle">Demander un accompagnement</h2>
+          <p>Remplis ce formulaire : il prépare automatiquement un message WhatsApp pour le bureau du REBT. Un membre te répond pour confirmer le point de rendez-vous et la visite de l’appartement.</p>
+          <ul class="tick-list">
+            <li>Accueil à ton arrivée à Thiès</li>
+            <li>Accompagnement à la première visite de logement</li>
+            <li>Orientation : université, inscriptions, transport, papiers</li>
+            <li>Gratuit, assuré par les étudiants du REBT</li>
+          </ul>
+        </div>
+        <form class="form-card" id="demandeForm">
+          <div class="form-row">
+            <label>Nom <input type="text" name="nom" required placeholder="Ton nom de famille"></label>
+            <label>Prénom <input type="text" name="prenom" required placeholder="Ton prénom"></label>
+          </div>
+          <div class="form-row">
+            <label>Téléphone / WhatsApp <input type="tel" name="tel" required placeholder="+221 ..."></label>
+            <label>Date d’arrivée à Thiès <input type="date" name="date" required></label>
+          </div>
+          <div class="form-row">
+            <label>Établissement / filière <input type="text" name="filiere" placeholder="Ex. UCAD / IUT de Thiès, Informatique…"></label>
+            <label>Lieu de départ <input type="text" name="depart" value="Bargny"></label>
+          </div>
+          <fieldset>
+            <legend>De quoi as-tu besoin ?</legend>
+            <div class="checks">
+              <label><input type="checkbox" name="besoins" value="Accueil à l'arrivée (premier CAD)" checked> Accueil à l’arrivée (premier CAD)</label>
+              <label><input type="checkbox" name="besoins" value="Visite accompagnée d'un appartement" checked> Visite accompagnée d’un appartement</label>
+              <label><input type="checkbox" name="besoins" value="Orientation administrative et campus"> Orientation administrative / campus</label>
+              <label><input type="checkbox" name="besoins" value="Hébergement temporaire"> Hébergement temporaire</label>
+              <label><input type="checkbox" name="besoins" value="Informations sur les quartiers et loyers"> Infos quartiers &amp; loyers</label>
+            </div>
+          </fieldset>
+          <label>Précisions (optionnel) <textarea name="details" rows="3" placeholder="Heure d'arrivée, quartier visé, nombre de personnes…"></textarea></label>
+          <button class="btn btn-primary btn-full" type="submit">Envoyer ma demande sur WhatsApp</button>
+          <p class="form-note" id="formNote">Aucune donnée n’est stockée sur ce site : le message s’ouvre directement dans WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== LE BUREAU ===================== -->
+    <section class="section section-alt" id="bureau" aria-labelledby="bureauTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">L’équipe</p>
+          <h2 id="bureauTitle">Le Bureau du REBT</h2>
+          <p>Des étudiants de Bargny installés à Thiès, bénévoles, qui assurent l’accueil, les visites et les activités de l’année.</p>
+        </div>
+        <div class="team-grid" id="bureauGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ACTIVITÉS ===================== -->
+    <section class="section" id="activites" aria-labelledby="activitesTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Vivre le REBT</p>
+          <h2 id="activitesTitle">Activités &amp; moments forts</h2>
+          <p>Chaque année : accueil des nouveaux, sorties, formations, entraide, célébrations et rencontres entre promotions.</p>
+        </div>
+        <div class="filters" id="activiteFilters" role="group" aria-label="Filtrer les activités"></div>
+        <div class="activity-grid" id="activitesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== GALERIE PHOTOS ===================== -->
+    <section class="section section-alt" id="galerie" aria-labelledby="galerieTitle">
+      <div class="container">
+        <div class="section-head galerie-head">
+          <div>
+            <p class="eyebrow">Souvenirs</p>
+            <h2 id="galerieTitle">Photos d’un événement REBT</h2>
+            <p id="galerieDesc"></p>
+          </div>
+          <div class="galerie-actions">
+            <a class="btn btn-small btn-primary" href="galerie.html">Ouvrir la page Galerie &amp; Souvenirs ↗</a>
+            <a class="btn btn-small btn-outline" id="galerieZip" href="#" download>Télécharger toutes les photos (.zip)</a>
+          </div>
+        </div>
+        <div class="filters" id="galerieFilters" role="group" aria-label="Filtrer les photos"></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== RESSOURCES / FAQ ===================== -->
+    <section class="section section-alt" id="ressources" aria-labelledby="ressourcesTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Utile &amp; pratique</p>
+          <h2 id="ressourcesTitle">Ressources, contacts et questions fréquentes</h2>
+        </div>
+        <div class="res-layout">
+          <div>
+            <h3>Documents &amp; liens</h3>
+            <div class="card-list" id="ressourcesList"></div>
+            <h3>Contacts utiles à Thiès</h3>
+            <div class="card-list" id="contactsList"></div>
+          </div>
+          <div>
+            <h3>Questions fréquentes</h3>
+            <div class="faq" id="faqList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REJOINDRE ===================== -->
+    <section class="section join" aria-labelledby="joinTitle">
+      <div class="container join-inner">
+        <div>
+          <p class="eyebrow">Ensemble</p>
+          <h2 id="joinTitle">Tu es de Bargny et tu étudies à Thiès ? Rejoins le REBT.</h2>
+          <p id="joinText"></p>
+          <div class="wa-bureau-block">
+            <p class="wa-bureau-label">WhatsApp du bureau (2 numéros) :</p>
+            <div class="wa-bureau-numbers" id="waBureauNumbers"></div>
+          </div>
+        </div>
+        <div class="join-actions">
+          <a class="btn btn-primary" id="joinWa" href="#" target="_blank" rel="noopener">Rejoindre le REBT (WhatsApp)</a>
+          <button class="btn btn-outline-light" type="button" data-wa-chooser-toggle>Je suis nouveau : demander l’accueil</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footerName">REBT</strong>
+        <p id="footerDesc"></p>
+      </div>
+      <div class="footer-contact" id="footerContact"></div>
+      <div class="footer-links">
+        <a href="#parcours">Parcours</a>
+        <a href="#logement">Logement</a>
+        <a href="#bureau">Bureau</a>
+        <a href="#activites">Activités</a>
+        <a href="galerie.html">Galerie &amp; Souvenirs</a>
+        <a href="#publications">Publications</a>
+        <a href="#avis">Avis anonymes</a>
+        <a href="#ressources">Ressources</a>
+        <a href="bureau-publier.html">Espace Bureau 🔒</a>
+      </div>
+      <p class="footer-copy" id="footerCopy"></p>
+    </div>
+  </footer>
+
+  <!-- Fenêtre de lecture d'une publication -->
+  <div class="pub-modal" id="pubModal" role="dialog" aria-modal="true" aria-labelledby="pubModalTitle">
+    <div class="pub-modal-card">
+      <button class="pub-modal-close" id="pubModalClose" type="button" aria-label="Fermer">×</button>
+      <div id="pubModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Fenêtre de choix des 2 numéros WhatsApp du bureau -->
+  <div class="wa-modal" id="waModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
+    <div class="wa-modal-card">
+      <button class="wa-modal-close" id="waModalClose" type="button" aria-label="Fermer">×</button>
+      <div class="wa-modal-icon" aria-hidden="true">💬</div>
+      <h2 id="waModalTitle">Contacter le bureau sur WhatsApp</h2>
+      <p>Choisis le numéro WhatsApp du bureau à écrire :</p>
+      <div id="waChooserNumbers"></div>
+    </div>
+  </div>
+
+  <!-- Bouton WhatsApp flottant -->
+  <div class="wa-float-wrap" id="waFloatWrap">
+    <button class="wa-float" id="waFloat" type="button" aria-label="Contacter le bureau du REBT sur WhatsApp" aria-expanded="false" aria-controls="waModal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.93 9.93 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.02c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.13.11-1.83-.11-.42-.14-.97-.32-1.66-.63-2.93-1.27-4.84-4.21-4.99-4.41-.15-.2-1.19-1.59-1.19-3.03 0-1.44.75-2.15 1.02-2.44.27-.29.59-.36.79-.36.2 0 .39 0 .57.01.18.01.43-.07.67.51.24.59.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.45.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.12.07.71-.17 1.39Z"/></svg>
+      <span>WhatsApp du bureau</span>
+    </button>
+  </div>
+
+  <script src="contenu.js"></script>
+  <script src="navigation.js"></script>
+  <script src="hero-anim.js"></script>
+  <script src="galerie.js"></script>
+  <script src="app.js"></script>
+  <script src="assistant.js"></script>
+</body>
+</html>
